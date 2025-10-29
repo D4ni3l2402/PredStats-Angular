@@ -35,6 +35,7 @@ export class ItemDetailsComponent {
 
           setTimeout(() => {
             console.log(this.effects)
+            //hallo
            } , 1000);
         });
       });
